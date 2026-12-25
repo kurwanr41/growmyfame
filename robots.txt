@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kurwanr41.github.io/growmyfame/sitemap.xml
